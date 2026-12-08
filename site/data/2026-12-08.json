@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2026-12-08-github-copilot-fusion-ga",
+    "date": "2026-12-08",
+    "title": "GitHub Copilot Fusion стал общедоступным: маршрутизация моделей лидирует в Coding Agent Index",
+    "summary": "7 декабря GitHub объявил GA Copilot Fusion на всех планах. Fusion Max набрал 60 баллов Artificial Analysis Coding Agent Index v2.1 против 58 у Claude Code с Fable 5.2, при $4.13 против $15.47 за тестовую задачу. Это агентная система, а не отдельная новая LLM.",
+    "why": "Для программирования важнее эффективность полного агента, чем выбор одной модели: Fusion переключает модели и режимы reasoning в ходе задачи. Результаты дают повод протестировать Copilot CLI на реальном репозитории, но лидерство в индексе небольшое и зависит от бенчмарка.",
+    "details": [
+      "7 декабря GitHub объявил общую доступность Copilot Fusion, ранее находившегося в preview. Система доступна в Copilot CLI, VS Code и других клиентах, с уровнями усилия Standard, High и Max; конкретные уровни и модели зависят от тарифа и политик доступа. Это не новые веса модели, а слой оркестрации моделей для агентного программирования.",
+      "Для каждого шага агент выбирает один из паттернов Single, Cascade или Critique: одна модель решает задачу, дешёвая модель с последующей проверкой или черновик с критиками из другой модельной семьи. GitHub учитывает стоимость переключения контекста и кеширование, сохраняя основную модель разговора, когда это выгодно.",
+      "В независимом Artificial Analysis Coding Agent Index v2.1 Fusion Max получил 60 баллов, Claude Code с Fable 5.2 — 58, Codex с GPT-6.2 Astra — 53. Средняя API-стоимость тестовой задачи: $4.13, $15.47 и $5.12 соответственно; время 29.8, 53.3 и 25.1 минуты. Это сравнение полных агентов и их конфигураций, а не чистых базовых моделей; двухбалльный разрыв не доказывает статистически значимое превосходство на любой задаче.",
+      "Fusion доступен на всех планах Copilot, но Max может быть недоступен на отдельных тарифах; оплачиваются вызовы используемых моделей, без отдельной надбавки за Fusion. До 31 декабря 2026 для платных планов действует 30% скидка на стоимость моделей в Fusion. Важное ограничение: если отклонённый черновик уже изменил файлы, Fusion не обязательно откатит эти изменения. Рекомендуется запускать на отдельной ветке, проверять diff и тесты; для сложных ROS2/C++ задач сравнить Fusion High/Max с текущим Claude Code или Codex."
+    ],
+    "topics": [
+      "GitHub Copilot",
+      "coding agents",
+      "multi-model orchestration",
+      "Artificial Analysis",
+      "benchmarks",
+      "pricing",
+      "IDE",
+      "CLI"
+    ],
+    "practical_value": "Высокая для разработчиков: попробовать Fusion High для отладки и Fusion Max для сложного рефакторинга, если тариф позволяет; сравнить успешность тестов, время и фактические AI credits.",
+    "sources": [
+      "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+      "https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-copilot-cli",
+      "https://artificialanalysis.ai/agents/coding-agents/comparisons/codex-vs-copilot-cli"
+    ]
+  }
+]
