@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2026-12-10-google-gemini-agent-workspace-minis",
+    "date": "2026-12-10",
+    "title": "Google расширила Gemini agent для бизнеса: Workspace, minis и выбор Claude",
+    "summary": "9 декабря Google начала поэтапное глобальное развёртывание Gemini agent для Workspace: многошаговые облачные задачи, интеграции через MCP, специализированные minis с отдельными правами и возможность использовать модели Anthropic. Поддержка OpenAI анонсирована для preview на следующей неделе.",
+    "why": "Сдвиг от чат-ассистента к управляемому исполнителю рабочих процессов в Gmail, Drive, Docs, Sheets и внешних сервисах. Особенно полезно командам с повторяющимися документными и операционными задачами; это конкурент ChatGPT Work и Claude по рабочему процессу, а не доказательство превосходства базовой Gemini-модели.",
+    "details": [
+      "9 декабря 2026 года Google объявила о расширении Gemini agent на Workspace Business и корпоративные сценарии. Агент выполняет многошаговые задания с постоянным облачным исполнением: собирает данные из Gmail и Drive, готовит документы, таблицы и презентации, а также продолжает работу после закрытия ноутбука.",
+      "Интеграции с Jira, Microsoft 365, Salesforce, ServiceNow и Slack используют в том числе MCP. Новые специализированные агенты minis разделены на личные и командные. Командные minis получают собственную учётную запись Workspace и по умолчанию не имеют доступа к личным данным; разрешения выдаются явно, а чувствительные действия требуют подтверждения.",
+      "Платформа оптимизирована для Gemini 4 Neon, но администраторы могут подключать Claude Opus 5.5 и Sonnet 5.5. Поддержка моделей OpenAI обещана в предварительном доступе на следующей неделе. Это заявленная функциональность продукта, а не независимый тест качества; публичных сопоставимых оценок end-to-end надёжности, стоимости завершённой задачи и скорости пока недостаточно.",
+      "Развёртывание поэтапное: новые клиенты Business Standard/Plus получают агент в Workspace и отдельном интерфейсе, Business Starter — в отдельном интерфейсе; существующие организации подключаются постепенно. Personal Google One, Education и Enterprise Starter не входят в первоначальную волну. Практический пилот: автоматизировать сбор еженедельных отчётов из почты, документов и задач с обязательной проверкой итоговых изменений человеком."
+    ],
+    "topics": [
+      "Google",
+      "Gemini agent",
+      "Google Workspace",
+      "minis",
+      "agentic workflows",
+      "MCP",
+      "Claude",
+      "enterprise AI"
+    ],
+    "practical_value": "Высокая для команд на Google Workspace: проверять на реальных многошаговых задачах с документами, почтой и Jira; доступность зависит от тарифа и этапа rollout.",
+    "sources": [
+      "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    ]
+  }
+]
