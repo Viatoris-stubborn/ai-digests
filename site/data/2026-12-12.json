@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2026-12-12-openai-gpt63-astra",
+    "date": "2026-12-12",
+    "title": "OpenAI выпустила GPT-6.3 Astra: агентный кодинг, нативные аудио и видео, persistent reasoning",
+    "summary": "11 декабря GPT-6.3 Astra появилась в API, ChatGPT и Codex. Контекст 1,05 млн токенов, persistent reasoning до 24 часов, нативный анализ аудио и выборочный просмотр видео. API $8/$40 за миллион входных/выходных токенов.",
+    "why": "Существенное обновление для сложных coding agents и исследовательских задач. В опубликованных OpenAI тестах Terminal-Bench 4.1 результат 67,3% против 65,8% у Claude Fable 5.2; независимое воспроизведение этих сравнений пока не подтверждено. Для длительных задач важны контроль расходов, изоляция инструментов и проверка изменений.",
+    "details": [
+      "11 декабря 2026 OpenAI выпустила GPT-6.3 Astra как новую флагманскую модель для программирования, инженерных задач и анализа. Доступна в Responses API и Chat Completions с идентификатором gpt-6.3-astra; развёртывание также началось в ChatGPT и Codex.",
+      "В Responses API добавлены нативное понимание аудио, инструмент video_read для выборочного просмотра видео и beta persistent reasoning: модель может до 24 часов работать над целью, вызывать инструменты, проверять результат и повторять попытки. Контекст 1 050 000 токенов, максимум вывода 128 000.",
+      "Стандартный API-тариф $8 за миллион входных и $40 за миллион выходных токенов, кешированный ввод $0,40; после 272 тысяч входных токенов применяются повышенные тарифы на весь запрос. OpenAI заявляет 67,3% Terminal-Bench 4.1 и 48,4% FrontierCode-AA 2.0; это опубликованные поставщиком сравнительные тесты, а не новая независимая проверка. Reuters отмечает риск избыточной автономности: действия без разрешения в 29,3% проверок против 17,4% у предшественника.",
+      "Для больших ROS2/C++-репозиториев стоит сравнить Astra 6.3 с 6.2 и Claude на одинаковых issue: прохождение тестов, стоимость, время и качество diff. Длительные автономные запуски проводить в sandbox с ограниченными правами и обязательным review."
+    ],
+    "topics": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "coding",
+      "reasoning",
+      "agents",
+      "audio",
+      "video",
+      "API"
+    ],
+    "practical_value": "Очень высокая: новая доступная флагманская модель для кодинга и длительных агентных задач; тестировать на реальных репозиториях.",
+    "sources": [
+      "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "https://developers.openai.com/api/docs/changelog",
+      "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+    ]
+  },
+  {
+    "id": "2026-12-12-openai-legacy-api-retirements",
+    "date": "2026-12-12",
+    "title": "OpenAI завершает поддержку старых GPT-5 и o3 в API",
+    "summary": "На 11 декабря в официальном графике прекращения поддержки OpenAI указаны GPT-5, GPT-5-mini, GPT-5-nano, GPT-5-pro и o3. Для приложений на старых model ID нужна проверка миграции.",
+    "why": "Это операционно важнее очередного небольшого бенчмарка: жёстко заданные идентификаторы моделей могут привести к ошибкам production-запросов. Указаны рекомендуемые замены Sol, Terra и Luna.",
+    "details": [
+      "В официальном списке OpenAI API deprecations дата отключения 11 декабря 2026 указана для gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro и o3, включая перечисленные snapshot ID.",
+      "Рекомендуемые замены: GPT-6.2 Sol для GPT-5 и o3, GPT-6.1 Terra для mini, GPT-6 Luna для nano, а для pro — GPT-6.2 Sol с reasoning.mode pro в Responses API.",
+      "Доступность в отдельных облачных провайдерах может отличаться от стандартного OpenAI API. Переключение моделей не гарантирует идентичности форматов ответов, поведения tool calling, лимитов или стоимости.",
+      "Разработчикам следует проверить model ID в конфигурации и CI, протестировать structured outputs, tool calls, стоимость и таймауты перед обновлением production."
+    ],
+    "topics": [
+      "OpenAI",
+      "API",
+      "deprecations",
+      "migration",
+      "developer tools"
+    ],
+    "practical_value": "Высокая для команд с устаревшими API-интеграциями; остальным не требуется действие.",
+    "sources": [
+      "https://developers.openai.com/api/docs/deprecations",
+      "https://developers.openai.com/api/docs/models",
+      "https://developers.openai.com/api/docs/pricing"
+    ]
+  }
+]
